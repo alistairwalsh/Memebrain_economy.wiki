@@ -14,6 +14,8 @@ Hardware wallets also exist in-game and the player has the choice to save their 
 Northside coin mining.
 ----------------------
 
+![](https://m.media-amazon.com/images/I/61rL73QFU7L._AC_SL1000_.jpg)
+
 Northside coin is mined with computer hardware and electricity. The cost of generating this electricity is the production cost of NSC. Renewable energy like solar panels would be the most cost-effective and environmentally friendly way of generating this power but gasoline-driven generators would also work.
 
 hydroponic/aquaponics
