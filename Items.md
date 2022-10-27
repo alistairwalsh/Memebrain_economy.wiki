@@ -21,7 +21,7 @@ hydroponic/aquaponics
 ![](https://www.tankmanagement.com.au/media/catalog/category/IBC1000_FG.jpg)
 For plant growth (it's no business of mine what plants you're growing!) and fish production, the hydroponic/aquaponics setup created from an IBC container and some 3D-printed parts is second to none as far as production and efficiency. It might take a bit of setting up to run automated off a raspberry pi SBC but with the ability to program the raspi and control electronics, the growth cycle can happily run on its own. If you can find some grow lights, the whole setup can be safely locked up inside a building or in an underground base.
 
-![](https://i.ebayimg.com/images/g/51AAAOSws99cIEaN/s-l1600.jpg)
+![](https://jandjaquafarms.com/Images/aquaponics/ibc2.jpg)
 
 3D printer
 ----------
