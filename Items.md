@@ -20,3 +20,10 @@ hydroponic/aquaponics
 -------------
 
 For plant growth (it's no business of mine what plants you're growing!) and fish production, the hydroponic/aquaponics setup created from an IBC container and some 3D-printed parts is second to none as far as production and efficiency. It might take a bit of setting up to run automated off a raspberry pi SBC but with the ability to program the raspi and control electronics, the growth cycle can happily run on its own. If you can find some grow lights, the whole setup can be safely locked up inside a building or in an underground base.
+
+3D printer
+----------
+
+Original Prusa i3 MK3S+ kit
+
+![](https://cdn.prusa3d.com/content/images/product/original/3328.jpg)
